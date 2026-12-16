@@ -723,7 +723,7 @@ html[lang="ru"] .exp__lines{font-size:clamp(34px,5.2vw,92px)}
           <button type="button" class="iconbtn" data-share="g63" data-name="Mercedes-AMG G 63" aria-label="Share the G 63 on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="g63" data-name="Mercedes-AMG G 63" aria-pressed="false" aria-label="Save Mercedes-AMG G 63 to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video data-auto src="videos/g63.mp4" data-vid="g63" poster="img/g63.webp" muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="none" tabindex="-1" aria-label="Black Mercedes-AMG G 63 in the EliteFleet showroom"></video>
+        <video data-auto src="videos/g63.mp4" data-vid="g63" data-clips="videos/g63.mp4|videos/g63.mp4.mp4" poster="img/g63.webp" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="none" tabindex="-1" aria-label="Black Mercedes-AMG G 63 in the EliteFleet showroom"></video>
       </div>
       <div class="card__body">
         <p class="card__cat">Luxury SUV</p>
@@ -1260,6 +1260,14 @@ const vio = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { if (e.target.preload !== 'auto') e.target.preload = 'auto'; play(e.target); } else e.target.pause();
 }), { threshold:.2, rootMargin:'120px 0px' });
 autoVids.forEach(v => vio.observe(v));
+/* cards with more than one clip: play them one after the other, on repeat */
+$$('video[data-clips]').forEach(v => {
+  const clips = v.dataset.clips.split('|'); let i = 0;
+  v.addEventListener('ended', () => {
+    i = (i + 1) % clips.length; v.src = clips[i];
+    if (v._inView) play(v);
+  });
+});
 const kick = () => autoVids.forEach(v => { if (v._inView || (v.id === 'film' && view === 'home')) play(v); });
 ['touchstart','pointerdown','keydown','scroll'].forEach(ev => addEventListener(ev, kick, { passive:true, once:true }));
 document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
