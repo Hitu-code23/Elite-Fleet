@@ -878,6 +878,17 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
 .card .card__spec,.card .card__rates{align-self:stretch}
 
 </style>
+<style>/* motion photos: cars shown with a still get a slow drift and a passing light */
+.card__shine{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+@media (prefers-reduced-motion:no-preference){
+@keyframes kbDrift{0%{scale:1.05;translate:-1.6% .6%}100%{scale:1.15;translate:1.6% -1.2%}}
+@keyframes kbShine{0%,58%{transform:translateX(-130%) skewX(-16deg);opacity:0}64%{opacity:1}92%{opacity:.9}100%{transform:translateX(330%) skewX(-16deg);opacity:0}}
+.card.is-still .card__media video{animation:kbDrift 16s ease-in-out infinite alternate;animation-play-state:paused}
+.card.is-still .card__shine::before{content:"";position:absolute;top:-15%;bottom:-15%;left:0;width:34%;background:linear-gradient(100deg,transparent 0,rgba(255,250,240,.07) 35%,rgba(255,244,225,.22) 50%,rgba(255,250,240,.07) 65%,transparent 100%);mix-blend-mode:screen;animation:kbShine 9s cubic-bezier(.45,0,.2,1) infinite;animation-play-state:paused}
+.card.is-still.kb-run .card__media video,.card.is-still.kb-run .card__shine::before{animation-play-state:running}
+}
+</style>
+<script>(function(){var run=function(){var c=document.querySelectorAll('.card.is-still');if(!c.length)return;if(!('IntersectionObserver' in window)){c.forEach(function(x){x.classList.add('kb-run')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('kb-run',e.isIntersecting)})},{rootMargin:'10% 0px'});c.forEach(function(x){io.observe(x)})};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();</script>
 </head>
 <body id="top">
 <div class="tint" aria-hidden="true"></div>
@@ -1224,7 +1235,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#F08A24" style="--c:#F08A24" id="artura" data-cat="sport">
+  <li class="card is-still" data-tint="#F08A24" style="--c:#F08A24" id="artura" data-cat="sport">
     <article aria-labelledby="t-artura">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1698879789886-5e8a29d453c9?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1232,7 +1243,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="artura" data-name="McLaren Artura" aria-label="Share the Artura on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="artura" data-name="McLaren Artura" aria-pressed="false" aria-label="Save McLaren Artura to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1698879789886-5e8a29d453c9?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Orange McLaren Artura parked at dusk"></video>
+        <video poster="https://images.unsplash.com/photo-1698879789886-5e8a29d453c9?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Orange McLaren Artura parked at dusk"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Hybrid supercar</p>
@@ -1248,7 +1259,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#C9CCD0" style="--c:#C9CCD0" id="gt3-rs" data-cat="sport">
+  <li class="card is-still" data-tint="#C9CCD0" style="--c:#C9CCD0" id="gt3-rs" data-cat="sport">
     <article aria-labelledby="t-gt3-rs">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1759001462231-cd26545a499e?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1256,7 +1267,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="gt3-rs" data-name="Porsche 911 GT3 RS" aria-label="Share the 911 GT3 RS on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="gt3-rs" data-name="Porsche 911 GT3 RS" aria-pressed="false" aria-label="Save Porsche 911 GT3 RS to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1759001462231-cd26545a499e?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Porsche 911 GT3 RS with red wheels"></video>
+        <video poster="https://images.unsplash.com/photo-1759001462231-cd26545a499e?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Porsche 911 GT3 RS with red wheels"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Track-focused sports car</p>
@@ -1344,7 +1355,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#8C8F99" style="--c:#8C8F99" id="phantom" data-cat="sedan">
+  <li class="card is-still" data-tint="#8C8F99" style="--c:#8C8F99" id="phantom" data-cat="sedan">
     <article aria-labelledby="t-phantom">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1776639520963-ba8b7475e9de?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1352,7 +1363,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="phantom" data-name="Rolls-Royce Phantom" aria-label="Share the Phantom on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="phantom" data-name="Rolls-Royce Phantom" aria-pressed="false" aria-label="Save Rolls-Royce Phantom to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1776639520963-ba8b7475e9de?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Rolls-Royce Phantom on a quiet street"></video>
+        <video poster="https://images.unsplash.com/photo-1776639520963-ba8b7475e9de?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Rolls-Royce Phantom on a quiet street"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Flagship luxury sedan</p>
@@ -1368,7 +1379,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#A0714F" style="--c:#A0714F" id="ghost" data-cat="sedan">
+  <li class="card is-still" data-tint="#A0714F" style="--c:#A0714F" id="ghost" data-cat="sedan">
     <article aria-labelledby="t-ghost">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1624804269473-828dcc30a210?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1376,7 +1387,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="ghost" data-name="Rolls-Royce Ghost" aria-label="Share the Ghost on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="ghost" data-name="Rolls-Royce Ghost" aria-pressed="false" aria-label="Save Rolls-Royce Ghost to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1624804269473-828dcc30a210?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Rolls-Royce Ghost in a garden"></video>
+        <video poster="https://images.unsplash.com/photo-1624804269473-828dcc30a210?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Rolls-Royce Ghost in a garden"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Luxury sedan</p>
@@ -1392,7 +1403,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#7D8590" style="--c:#7D8590" id="bentayga" data-cat="suv">
+  <li class="card is-still" data-tint="#7D8590" style="--c:#7D8590" id="bentayga" data-cat="suv">
     <article aria-labelledby="t-bentayga">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1709245647374-a6ecf222ab8a?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1400,7 +1411,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="bentayga" data-name="Bentley Bentayga" aria-label="Share the Bentayga on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="bentayga" data-name="Bentley Bentayga" aria-pressed="false" aria-label="Save Bentley Bentayga to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1709245647374-a6ecf222ab8a?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Bentley Bentayga"></video>
+        <video poster="https://images.unsplash.com/photo-1709245647374-a6ecf222ab8a?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Bentley Bentayga"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Luxury SUV</p>
@@ -1416,7 +1427,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#A9AEB5" style="--c:#A9AEB5" id="escalade" data-cat="suv">
+  <li class="card is-still" data-tint="#A9AEB5" style="--c:#A9AEB5" id="escalade" data-cat="suv">
     <article aria-labelledby="t-escalade">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1767749995458-b0927324e4d0?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1424,7 +1435,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="escalade" data-name="Cadillac Escalade" aria-label="Share the Escalade on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="escalade" data-name="Cadillac Escalade" aria-pressed="false" aria-label="Save Cadillac Escalade to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1767749995458-b0927324e4d0?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Cadillac Escalade"></video>
+        <video poster="https://images.unsplash.com/photo-1767749995458-b0927324e4d0?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Cadillac Escalade"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Full-size luxury SUV</p>
@@ -1440,7 +1451,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#6B7280" style="--c:#6B7280" id="rsq8" data-cat="suv">
+  <li class="card is-still" data-tint="#6B7280" style="--c:#6B7280" id="rsq8" data-cat="suv">
     <article aria-labelledby="t-rsq8">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1760688962576-1e2ff91424ba?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1448,7 +1459,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="rsq8" data-name="Audi RS Q8" aria-label="Share the RS Q8 on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="rsq8" data-name="Audi RS Q8" aria-pressed="false" aria-label="Save Audi RS Q8 to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1760688962576-1e2ff91424ba?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Audi RS Q8 in a dim garage"></video>
+        <video poster="https://images.unsplash.com/photo-1760688962576-1e2ff91424ba?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="Black Audi RS Q8 in a dim garage"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Performance SUV</p>
@@ -1464,7 +1475,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#C8B48A" style="--c:#C8B48A" id="patrol" data-cat="suv">
+  <li class="card is-still" data-tint="#C8B48A" style="--c:#C8B48A" id="patrol" data-cat="suv">
     <article aria-labelledby="t-patrol">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1742230285052-8c3b445c01fc?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1472,7 +1483,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="patrol" data-name="Nissan Patrol" aria-label="Share the Patrol on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="patrol" data-name="Nissan Patrol" aria-pressed="false" aria-label="Save Nissan Patrol to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1742230285052-8c3b445c01fc?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Nissan Patrol on desert sand"></video>
+        <video poster="https://images.unsplash.com/photo-1742230285052-8c3b445c01fc?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Nissan Patrol on desert sand"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Full-size SUV</p>
@@ -1488,7 +1499,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
       </div>
     </article>
   </li>
-  <li class="card" data-tint="#BFC3C8" style="--c:#BFC3C8" id="glc" data-cat="suv">
+  <li class="card is-still" data-tint="#BFC3C8" style="--c:#BFC3C8" id="glc" data-cat="suv">
     <article aria-labelledby="t-glc">
       <span class="card__amb" style="background-image:url(https://images.unsplash.com/photo-1616874946938-69c1374f3e60?w=48&h=60&fit=crop&fm=webp&q=72&auto=format)" aria-hidden="true"></span>
       <div class="card__media">
@@ -1496,7 +1507,7 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
           <button type="button" class="iconbtn" data-share="glc" data-name="Mercedes-Benz GLC 200" aria-label="Share the GLC 200 on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
           <button type="button" class="iconbtn" data-fav="glc" data-name="Mercedes-Benz GLC 200" aria-pressed="false" aria-label="Save Mercedes-Benz GLC 200 to your shortlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20.3s-7.5-4.6-9.3-9.4C1.4 7.4 3.7 4 7.2 4c2 0 3.6 1.1 4.8 2.8C13.2 5.1 14.8 4 16.8 4c3.5 0 5.8 3.4 4.5 6.9-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg></button>
         </div>
-        <video poster="https://images.unsplash.com/photo-1616874946938-69c1374f3e60?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Mercedes-Benz GLC by a forest"></video>
+        <video poster="https://images.unsplash.com/photo-1616874946938-69c1374f3e60?w=900&h=1125&fit=crop&fm=webp&q=72&auto=format" muted playsinline preload="none" tabindex="-1" aria-label="White Mercedes-Benz GLC by a forest"></video><span class="card__shine" aria-hidden="true"></span>
       </div>
       <div class="card__body">
         <p class="card__cat">Premium SUV</p>
