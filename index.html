@@ -576,6 +576,16 @@ html[lang="ru"] .exp__lines{font-size:clamp(34px,5.2vw,92px)}
 .soc-link svg{margin-top:2px}
 @media (max-width:560px){ .direct li{gap:12px} .direct .direct__k{gap:10px} .direct__ico{width:36px;height:36px} .direct__ico svg{width:16px;height:16px} .direct a,.direct .hours{font-size:14px} }
 .direct .direct__l{line-height:1.2}
+
+/* footer film: full-bleed, edge to edge, fades into the footer */
+.ffilm{background:var(--black)}
+.ffilm__wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-top:1px solid var(--line);background:#101213}
+.ffilm__vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.82;filter:saturate(1.25) contrast(1.08) brightness(.76)}
+.ffilm__wrap::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.5) 13%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 68%,rgba(0,0,0,.48) 86%,rgba(0,0,0,.94) 100%)}
+.ffilm__label{position:absolute;z-index:2;inset-inline-start:var(--gutter);bottom:22px;color:rgba(240,241,238,.72);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.ffilm + .foot{border-top:0}
+@media (max-width:900px), (max-aspect-ratio:4/5){ .ffilm__wrap{aspect-ratio:auto;height:100svh;min-height:560px} .ffilm__label{bottom:16px} }
+@media (max-width:560px){ .ffilm__wrap{height:76svh;min-height:420px} .ffilm__label{font-size:9px;letter-spacing:.14em} }
 </style>
 <style>/* ===== G 63 film, above the footer ===== */
 .gfilm{position:relative;overflow:hidden;background:var(--black);padding:clamp(96px,14vh,170px) var(--gutter);border-top:1px solid var(--line);isolation:isolate}
@@ -1013,24 +1023,10 @@ html[lang="ru"] .exp__lines{font-size:clamp(34px,5.2vw,92px)}
 
 </main>
 <a class="wa-float is-hidden" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat with EliteFleet on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.06 3 3.4 8.66 3.4 15.63c0 2.23.58 4.4 1.69 6.32L3.3 29l7.24-1.9a12.6 12.6 0 0 0 5.5 1.26h.01c6.97 0 12.64-5.67 12.64-12.64 0-3.38-1.32-6.55-3.71-8.94A12.56 12.56 0 0 0 16.04 3zm0 23.22h-.01c-1.89 0-3.74-.51-5.36-1.47l-.38-.23-4.3 1.13 1.15-4.19-.25-.43a10.45 10.45 0 0 1-1.6-5.57c0-5.8 4.72-10.52 10.53-10.52 2.81 0 5.45 1.1 7.44 3.09a10.45 10.45 0 0 1 3.08 7.44c0 5.8-4.72 10.52-10.52 10.52zm5.77-7.88c-.32-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.33-.49-2.54-1.57-.94-.84-1.57-1.87-1.75-2.19-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.75.24 1.44.21 1.98.13.6-.09 1.87-.77 2.13-1.5.26-.74.26-1.37.18-1.5-.08-.13-.29-.21-.61-.37z"/></svg><span class="wa-float__label">Chat on WhatsApp</span></a>
-<section class="gfilm" id="g63-film" data-reveal aria-labelledby="gfilmTitle">
-  <div class="gfilm__glow" aria-hidden="true"></div>
-  <span class="gfilm__word" aria-hidden="true">Cullinan</span>
-  <div class="gfilm__inner">
-    <div class="gfilm__stage">
-      <div class="gfilm__frame">
-        <video id="gfilmVid" data-auto src="videos/cullinan-hd-3.mp4" poster="img/cullinan-film.webp" muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="none" tabindex="-1" aria-label="The black Rolls-Royce Cullinan by the Burj Al Arab in Dubai"></video>
-        <div class="gfilm__shade" aria-hidden="true"></div>
-        <div class="gfilm__hud gfilm__hud--top" aria-hidden="true"><span><i></i>EliteFleet · Film 01</span><span>Cullinan</span></div>
-        <div class="gfilm__hud gfilm__hud--bot" aria-hidden="true"><span id="gfilmTc">00:00</span><span class="gfilm__track"><b id="gfilmBar"></b></span><span id="gfilmDur">00:15</span></div>
-      </div>
-    </div>
-    <div class="gfilm__copy">
-      <p class="gfilm__kicker"><span>On film</span></p>
-      <h2 class="display" id="gfilmTitle">Dubai, by Rolls-Royce.</h2>
-      <p class="gfilm__lede">Our black Cullinan by the Burj Al Arab. Rent it by the day, the week or the month.</p>
-      <div class="gfilm__cta"><a class="btn" href="#/contact/cullinan">Reserve the Cullinan</a><a class="btn btn--line" href="#/collection/cullinan">See it in the collection</a></div>
-    </div>
+<section class="ffilm" id="film-footer" aria-label="EliteFleet on film">
+  <div class="ffilm__wrap">
+    <video id="ffilmVid" class="ffilm__vid" data-auto src="videos/hero-hd-3.mp4" poster="img/ffilm-wide.webp" data-wide="videos/hero-hd-3.mp4" data-wide-poster="img/ffilm-wide.webp" data-wide-label="Live / Lamborghini Urus" data-wide-alt="The purple Lamborghini Urus in the EliteFleet showroom" data-tall="videos/cullinan-hd-3.mp4" data-tall-poster="img/cullinan-film.webp" data-tall-label="Live / Rolls-Royce Cullinan" data-tall-alt="The black Rolls-Royce Cullinan by the Burj Al Arab in Dubai" muted loop playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="none" tabindex="-1" aria-label="The purple Lamborghini Urus in the EliteFleet showroom"></video>
+    <span class="ffilm__label" id="ffilmLabel" aria-hidden="true">Live / Lamborghini Urus</span>
   </div>
 </section>
 <footer class="foot" id="contact">
@@ -1251,22 +1247,22 @@ const kick = () => autoVids.forEach(v => { if (v._inView || (v.id === 'film' && 
 ['touchstart','pointerdown','keydown','scroll'].forEach(ev => addEventListener(ev, kick, { passive:true, once:true }));
 document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
 
-/* G 63 film above the footer: timecode + progress line while it plays */
+/* footer film: wide clip on landscape screens, tall clip on phones */
 {
-  const gv = $('#gfilmVid'), bar = $('#gfilmBar'), tc = $('#gfilmTc'), dur = $('#gfilmDur');
-  if (gv && bar) {
-    const mmss = x => '00:' + String(Math.floor(x)).padStart(2, '0');
-    let raf = 0, last = -1;
-    const paint = () => {
-      if (!gv.duration) return;
-      bar.style.transform = 'scaleX(' + (gv.currentTime / gv.duration) + ')';
-      const sec = Math.floor(gv.currentTime);
-      if (sec !== last) { last = sec; tc.textContent = mmss(sec); }
+  const fv = $('#ffilmVid'), fl = $('#ffilmLabel');
+  if (fv) {
+    const mq = matchMedia('(max-width:900px), (max-aspect-ratio:4/5)');
+    const pick = () => {
+      const k = mq.matches ? 'tall' : 'wide', d = fv.dataset;
+      const src = d[k];
+      if (fv.getAttribute('src') !== src) {
+        fv.poster = d[k + 'Poster']; fv.setAttribute('src', src); fv.setAttribute('aria-label', d[k + 'Alt']);
+        if (fl) fl.textContent = d[k + 'Label'];
+        if (fv._inView) play(fv);
+      }
     };
-    const tick = () => { paint(); raf = requestAnimationFrame(tick); };
-    gv.addEventListener('loadedmetadata', () => { if (gv.duration) dur.textContent = mmss(gv.duration); });
-    gv.addEventListener('playing', () => { cancelAnimationFrame(raf); tick(); });
-    gv.addEventListener('pause', () => cancelAnimationFrame(raf));
+    pick();
+    if (mq.addEventListener) mq.addEventListener('change', pick); else mq.addListener(pick);
   }
 }
 
