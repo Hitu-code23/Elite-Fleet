@@ -700,19 +700,19 @@ html{scrollbar-color:color-mix(in oklab,var(--tint) 45%,#333) #000}
 .chapters{position:relative}
 .chaps{position:relative}
 .chap,.card{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:#000;--p:0}
-.chap__in,.card article{position:absolute;inset:0;transform:scale(calc(1 - var(--p) * .07));transform-origin:50% 0}
-.chap__amb,.card__amb{position:absolute;inset:-10%;background-size:cover;background-position:center;filter:blur(30px) saturate(1.5) brightness(.46);transform:scale(1.06)}
+.chap__in,.card article{position:absolute;inset:0;transform:scale(calc(1 - var(--p) * .05));transform-origin:50% 0}
+.chap__amb,.card__amb{position:absolute;inset:-10%;background-size:cover;background-position:center;filter:blur(30px) saturate(1.6) brightness(.58);transform:scale(1.06)}
 .chap__shade,.card article::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.74) 34%,rgba(0,0,0,.2) 62%,transparent 80%),
+  background:linear-gradient(90deg,rgba(0,0,0,.86) 0%,rgba(0,0,0,.6) 32%,rgba(0,0,0,.14) 60%,transparent 78%),
   radial-gradient(55% 75% at 82% 55%,color-mix(in oklab,var(--c) 32%,transparent),transparent 72%),
   linear-gradient(to top,rgba(0,0,0,.55),transparent 32%)}
-[dir="rtl"] .chap__shade,[dir="rtl"] .card article::before{background:linear-gradient(270deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.74) 34%,rgba(0,0,0,.2) 62%,transparent 80%),radial-gradient(55% 75% at 18% 55%,color-mix(in oklab,var(--c) 32%,transparent),transparent 72%),linear-gradient(to top,rgba(0,0,0,.55),transparent 32%)}
+[dir="rtl"] .chap__shade,[dir="rtl"] .card article::before{background:linear-gradient(270deg,rgba(0,0,0,.86) 0%,rgba(0,0,0,.6) 32%,rgba(0,0,0,.14) 60%,transparent 78%),radial-gradient(55% 75% at 18% 55%,color-mix(in oklab,var(--c) 32%,transparent),transparent 72%),linear-gradient(to top,rgba(0,0,0,.55),transparent 32%)}
 .chap__dim,.card article::after{content:"";position:absolute;inset:0;z-index:8;background:#000;opacity:calc(var(--p) * .72);pointer-events:none}
 
 /* the film: full height, flush to the edge, feathered into the colour wash */
 .chap__film,.card .card__media{position:absolute;z-index:2;top:0;bottom:0;inset-inline-end:0;height:auto;aspect-ratio:9/16;max-width:62vw;overflow:hidden;background:transparent!important;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%)}
-[dir="rtl"] .chap__film,[dir="rtl"] .card .card__media{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 24%);mask-image:linear-gradient(270deg,transparent 0,#000 24%)}
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+[dir="rtl"] .chap__film,[dir="rtl"] .card .card__media{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 34%);mask-image:linear-gradient(270deg,transparent 0,#000 34%)}
 .chap__film video,.card .card__media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:none!important;mask-image:none!important}
 .card:hover .card__media video{transform:none}
 
@@ -733,8 +733,8 @@ html{scrollbar-color:color-mix(in oklab,var(--tint) 45%,#333) #000}
 .coll .filters button[aria-pressed="true"]{background:var(--bone)}
 .cards{display:block}
 .card.is-offset{margin-top:0}
-.card .card__tools{top:calc(150px + env(safe-area-inset-top,0px));inset-inline-end:var(--gutter);right:auto}
-[dir="rtl"] .card .card__tools{left:auto}
+.card .card__tools{top:calc(150px + env(safe-area-inset-top,0px));right:var(--gutter);left:auto}
+[dir="rtl"] .card .card__tools{left:var(--gutter);right:auto}
 .card .card__model{font-size:clamp(56px,min(8.2vw,14.5vh),196px);line-height:.84;letter-spacing:-.035em}
 .card .card__make{display:block}
 .card .card__deal{margin-top:clamp(14px,2.2vh,22px)}
@@ -788,8 +788,8 @@ html{scrollbar-color:color-mix(in oklab,var(--tint) 45%,#333) #000}
 .mani__k{display:flex;align-items:center;gap:14px;margin:0 0 clamp(30px,5vh,60px);font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--tint)}
 .mani__k::before{content:"";width:44px;height:1px;background:currentColor}
 .mani__list{list-style:none;margin:0;padding:0}
-.mani__list li{font-size:clamp(48px,10.4vw,200px);line-height:.92;letter-spacing:-.035em}
-.mani__list li:nth-child(2){padding-inline-start:12vw;font-style:italic;color:color-mix(in oklab,var(--tint) 50%,var(--bone))}
+.mani__list li{font-size:clamp(48px,8vw,170px);line-height:.92;letter-spacing:-.035em}
+.mani__list li:nth-child(2){padding-inline-start:9vw;font-style:italic;color:color-mix(in oklab,var(--tint) 50%,var(--bone))}
 .mani__list li:nth-child(3){padding-inline-start:5vw}
 .mani__cta{margin-top:clamp(48px,9vh,100px)}
 
@@ -827,7 +827,7 @@ html{scrollbar-color:color-mix(in oklab,var(--tint) 45%,#333) #000}
     background:linear-gradient(to top,#000 0%,rgba(0,0,0,.86) 28%,rgba(0,0,0,.3) 54%,transparent 68%),
     linear-gradient(to bottom,rgba(0,0,0,.6),transparent 20%),
     linear-gradient(to top,color-mix(in oklab,var(--c) 34%,transparent),transparent 46%)}
-  .chap__copy,.card .card__body{z-index:4;inset-inline:var(--gutter);width:auto;bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+  .chap__copy,.card .card__body{z-index:4;inset-inline:var(--gutter);width:auto;bottom:calc(88px + env(safe-area-inset-bottom,0px))}
   .chap__n{margin-bottom:16px}
   .chap__name{font-size:clamp(52px,16.5vw,104px)}
   .chap__cat,.card .card__cat{font-size:19px;margin-top:12px}
@@ -836,7 +836,8 @@ html{scrollbar-color:color-mix(in oklab,var(--tint) 45%,#333) #000}
   .js.motion .chap__film,.js.motion .card .card__media,[dir="rtl"].js.motion .chap__film,[dir="rtl"].js.motion .card .card__media{clip-path:none}
 
   .coll .filters{position:relative;top:auto;padding-bottom:26px}
-  .card .card__tools{top:calc(84px + env(safe-area-inset-top,0px));inset-inline-end:16px}
+  .card .card__tools{top:calc(84px + env(safe-area-inset-top,0px));right:16px;left:auto}
+  [dir="rtl"] .card .card__tools{left:16px;right:auto}
   .card .card__model{font-size:clamp(46px,13.5vw,86px)}
   .card .card__deal{margin-top:12px;font-size:11.5px;padding:5px 10px 5px 8px}
   .card .card__spec{margin-top:10px;padding:9px 0;font-size:13.5px}
