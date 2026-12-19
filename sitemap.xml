@@ -1,9 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://efcars.ae/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://efcars.ae/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://efcars.ae/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://efcars.ae/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://efcars.ae/"/>
+  </url>
+  <url>
+    <loc>https://efcars.ae/?lang=ar</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://efcars.ae/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://efcars.ae/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://efcars.ae/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://efcars.ae/"/>
+  </url>
+  <url>
+    <loc>https://efcars.ae/?lang=ru</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://efcars.ae/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://efcars.ae/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://efcars.ae/?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://efcars.ae/"/>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/cullinan.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/cullinan.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/urus.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/urus.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/g63.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/g63.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/range-rover.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/range-rover.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/yukon.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/yukon.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/roma-spider.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/roma-spider.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://efcars.ae/cars/m4-convertible.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://efcars.ae/cars/m4-convertible.jpg</image:loc></image:image>
   </url>
 </urlset>
