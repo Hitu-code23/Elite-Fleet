@@ -1500,7 +1500,7 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.cont
 
 /* videos: always muted, no controls. Poster first, the file loads only when it's about to be seen,
    and phones (or slow connections) get a lighter copy from videos/m/ */
-const LITE_SET = new Set(["cullinan-hd-1", "cullinan-hd-2", "cullinan-hd-3", "g63-hd-1", "hero-hd-1", "hero-hd-2", "hero-hd-3", "hero-hd-4", "hero-hd-5", "m4-convertible-hd-1", "range-rover-hd-1", "roma-spider-hd-1", "roma-spider-hd-2", "roma-spider-hd-3", "urus-hd-1", "yukon-hd-1", "yukon-hd-2"]);
+const LITE_SET = new Set(["cullinan-hd-1", "cullinan-hd-2", "cullinan-hd-3", "footer-urus", "g63-hd-1", "hero-hd-1", "hero-hd-2", "hero-hd-3", "hero-hd-4", "hero-hd-5", "m4-convertible-hd-1", "range-rover-hd-1", "roma-spider-hd-1", "roma-spider-hd-2", "roma-spider-hd-3", "urus-hd-1", "yukon-hd-1", "yukon-hd-2"]);
 const lite = (() => { const c = navigator.connection; return matchMedia('(max-width:900px), (max-aspect-ratio:4/5)').matches || !!(c && (c.saveData || /2g|3g/.test(c.effectiveType || ''))); })();
 const vsrc = p => { const m = (p || '').match(/^videos\/([\w-]+)\.mp4$/); return (lite && m && LITE_SET.has(m[1])) ? 'videos/m/' + m[1] + '.mp4' : p; };
 const play = v => { if (!v.getAttribute('src')) return; v.muted = true; v.playsInline = true; const p = v.play(); if (p) p.catch(() => {}); };
