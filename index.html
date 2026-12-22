@@ -122,8 +122,9 @@ video::-webkit-media-controls,video::-webkit-media-controls-start-playback-butto
 .js .hero__film{clip-path:inset(0 49.7% 0 49.7%);transform:scale(1.12)}
 .is-ready .hero__film{clip-path:inset(0);transform:scale(1);transition:clip-path 1.7s var(--ease) .1s,transform 3.4s var(--ease-out) .1s}
 /* while the opening intro covers the screen, keep the hero still fully painted underneath (nothing visible changes); it snaps to its reveal start before the intro lifts */
-@media (prefers-reduced-motion:no-preference){.intro-on .hero__film{animation:filmHold 1.5s step-end}}
+@media (prefers-reduced-motion:no-preference){.intro-on .hero__film,.intro-on .hero__word{animation:filmHold 1.5s step-end}.intro-on .hero__row{animation:rowHold 1.5s step-end}}
 @keyframes filmHold{0%,100%{clip-path:none;transform:none}}
+@keyframes rowHold{0%,100%{opacity:1}}
 .js .hero__word{transform:translateY(105%)}
 .is-ready .hero__word{transform:none;transition:transform 1.4s var(--ease) .85s}
 .js .hero__row{opacity:0}
