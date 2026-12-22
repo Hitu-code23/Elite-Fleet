@@ -23,6 +23,27 @@
 <meta http-equiv="refresh" content="0; url=../#/contact/defender">
 <script>location.replace('../#/contact/defender' + location.search)</script>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#000;color:#ECE7DF;font:16px Arial,sans-serif}a{color:#C9A24E}</style>
+<!-- EliteFleet analytics (GA4): gtag.js loads after the page is ready, events queue until then -->
+<script>
+(function(w,d){var ID='G-H51HFG9YH0',L=w.location;w.dataLayer=w.dataLayer||[];function g(){w.dataLayer.push(arguments)}w.gtag=g;
+var internal=false;try{if(/[?&]ef_internal=1\b/.test(L.search))localStorage.setItem('ef_internal','1');if(/[?&]ef_internal=0\b/.test(L.search))localStorage.removeItem('ef_internal');internal=localStorage.getItem('ef_internal')==='1'}catch(e){}
+var lang=(d.documentElement.lang||'en').slice(0,2);
+var route=function(){var m=L.hash.match(/^#\/([\w-]+)(?:\/([\w-]+))?/);return m?m[1]+(m[2]?'/'+m[2]:''):''};
+var carFromPath=function(){var m=L.pathname.match(/\/cars\/([\w-]+)\.html$/);if(m)return m[1];m=L.hash.match(/^#\/collection\/([\w-]+)/);return m?m[1]:''};
+var pageLoc=function(){var r=route(),u=L.origin+L.pathname;return r?u+'?view='+r:u};
+var base={page_language:lang};if(internal)base.traffic_type='internal';
+g('js',new Date());g('config',ID,Object.assign({send_page_view:false},base));
+var pv=function(){g('event','page_view',Object.assign({page_location:pageLoc(),page_title:d.title},base))};pv();
+var last=route();w.addEventListener('hashchange',function(){var r=route();if(r!==last){last=r;setTimeout(pv,60)}});
+var ev=function(name,p){g('event',name,Object.assign({car_id:carFromPath()},p||{}))};w.efTrack=ev;
+var where=function(a){var s=a.closest('[data-ga],footer,header,nav,form,section,main,aside');if(!s)return'page';return s.getAttribute('data-ga')||s.id||s.className.split(' ')[0]||s.tagName.toLowerCase()};
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(/wa\.me\/\d/.test(h))ev('whatsapp_click',{link_location:where(a)});else if(/^tel:/i.test(h))ev('phone_call_click',{link_location:where(a)});else if(/^mailto:/i.test(h))ev('email_click',{link_location:where(a)})},true);
+var done=false,load=function(){if(done)return;done=true;var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)};
+['pointerdown','keydown','touchstart','scroll'].forEach(function(t){w.addEventListener(t,load,{once:true,passive:true})});
+w.addEventListener('load',function(){setTimeout(function(){(w.requestIdleCallback||setTimeout)(load,{timeout:1500})},1500)})
+})(window,document);
+</script>
 </head>
 <body><p>Opening <a href="../#/contact/defender">Land Rover Defender — rent in Dubai | EliteFleet</a>…</p></body>
 </html>

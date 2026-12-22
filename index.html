@@ -910,6 +910,27 @@ html[lang="ar"] .mani__list li,html[lang="ar"] .way__title,html[lang="ar"] .phea
 @media (max-width:560px){.smap__frame{aspect-ratio:4/4.6}.smap__name{font-size:26px}.smap__card{flex-direction:column;align-items:stretch}.smap__btn{justify-content:center}}
 </style>
 <script>document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('showroomMap');if(!f)return;var i=f.querySelector('iframe'),go=function(){if(i.src)return;i.addEventListener('load',function(){f.classList.add('is-loaded')});i.src=i.dataset.src;i.removeAttribute('tabindex')};if(!('IntersectionObserver' in window)){go();return}var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){go();o.disconnect()}},{rootMargin:'300px 0px'});o.observe(f)});</script>
+<!-- EliteFleet analytics (GA4): gtag.js loads after the page is ready, events queue until then -->
+<script>
+(function(w,d){var ID='G-H51HFG9YH0',L=w.location;w.dataLayer=w.dataLayer||[];function g(){w.dataLayer.push(arguments)}w.gtag=g;
+var internal=false;try{if(/[?&]ef_internal=1\b/.test(L.search))localStorage.setItem('ef_internal','1');if(/[?&]ef_internal=0\b/.test(L.search))localStorage.removeItem('ef_internal');internal=localStorage.getItem('ef_internal')==='1'}catch(e){}
+var lang=(d.documentElement.lang||'en').slice(0,2);
+var route=function(){var m=L.hash.match(/^#\/([\w-]+)(?:\/([\w-]+))?/);return m?m[1]+(m[2]?'/'+m[2]:''):''};
+var carFromPath=function(){var m=L.pathname.match(/\/cars\/([\w-]+)\.html$/);if(m)return m[1];m=L.hash.match(/^#\/collection\/([\w-]+)/);return m?m[1]:''};
+var pageLoc=function(){var r=route(),u=L.origin+L.pathname;return r?u+'?view='+r:u};
+var base={page_language:lang};if(internal)base.traffic_type='internal';
+g('js',new Date());g('config',ID,Object.assign({send_page_view:false},base));
+var pv=function(){g('event','page_view',Object.assign({page_location:pageLoc(),page_title:d.title},base))};pv();
+var last=route();w.addEventListener('hashchange',function(){var r=route();if(r!==last){last=r;setTimeout(pv,60)}});
+var ev=function(name,p){g('event',name,Object.assign({car_id:carFromPath()},p||{}))};w.efTrack=ev;
+var where=function(a){var s=a.closest('[data-ga],footer,header,nav,form,section,main,aside');if(!s)return'page';return s.getAttribute('data-ga')||s.id||s.className.split(' ')[0]||s.tagName.toLowerCase()};
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(/wa\.me\/\d/.test(h))ev('whatsapp_click',{link_location:where(a)});else if(/^tel:/i.test(h))ev('phone_call_click',{link_location:where(a)});else if(/^mailto:/i.test(h))ev('email_click',{link_location:where(a)})},true);
+var done=false,load=function(){if(done)return;done=true;var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)};
+['pointerdown','keydown','touchstart','scroll'].forEach(function(t){w.addEventListener(t,load,{once:true,passive:true})});
+w.addEventListener('load',function(){setTimeout(function(){(w.requestIdleCallback||setTimeout)(load,{timeout:1500})},1500)})
+})(window,document);
+</script>
 </head>
 <body id="top">
 <div class="tint" aria-hidden="true"></div>
@@ -1853,6 +1874,7 @@ paintFavs();
 $$('[data-share]').forEach(b => b.addEventListener('click', () => {
   const url = location.href.split('#')[0].split('?')[0].replace(/index\.html$/, '') + 'cars/' + b.dataset.share + '.html#open';
   const text = L('share')(b.dataset.name, url);
+  window.efTrack && efTrack('share', { method: 'whatsapp', content_type: 'car', item_id: b.dataset.share, car_id: b.dataset.share });
   window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
 }));
 
@@ -2009,6 +2031,7 @@ form.addEventListener('submit', e => {
   e.preventDefault();
   status.className = 'status'; status.textContent = '';
   const payIn = $('input[name="pay"]:checked', form); const pay = payIn && payIn.value ? payIn.closest('label').textContent.trim() : '';
+  const carIn = $('input[name="car"]:checked', form), carId = carIn ? carIn.dataset.id || '' : '';
   const car = form.car.value, name = form.name.value.trim(), tel = form.tel.value.trim(), note = form.note.value.trim();
   let ok = true, first = null;
   const check = (cond, id, msg, field, focusEl) => { if (!setErr(id, cond ? '' : msg, field)) { ok = false; first = first || focusEl || field; } };
@@ -2027,10 +2050,12 @@ form.addEventListener('submit', e => {
   ].filter(Boolean).join('\n');
   if (via === 'whatsapp') {
     if (!CONFIG.whatsapp) { status.className = 'status is-err'; status.textContent = "WhatsApp isn't connected yet. Add the business number in CONFIG, or send by email."; return; }
+    window.efTrack && efTrack('generate_lead', { lead_method: 'whatsapp', car_id: carId, car_name: car });
     window.open('https://wa.me/' + CONFIG.whatsapp.replace(/\D/g,'') + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
     status.className = 'status is-ok'; status.textContent = t('Your enquiry is ready in WhatsApp. Tap send there and our team will reply with availability.');
   } else {
     if (!CONFIG.email) { status.className = 'status is-err'; status.textContent = "Email isn't connected yet. Add the business address in CONFIG, or send on WhatsApp."; return; }
+    window.efTrack && efTrack('generate_lead', { lead_method: 'email', car_id: carId, car_name: car });
     location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('Rental enquiry: ' + car) + '&body=' + encodeURIComponent(msg);
     status.className = 'status is-ok'; status.textContent = t('Your enquiry is ready in your email app. Send it there and our team will reply with availability.');
   }
