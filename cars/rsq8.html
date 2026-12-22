@@ -86,8 +86,8 @@ var carFromPath=function(){var m=L.pathname.match(/\/cars\/([\w-]+)\.html$/);if(
 var pageLoc=function(){var r=route(),q=new URLSearchParams(L.search);q.delete('ef_internal');q.delete('v');if(r)q.set('view',r);q=q.toString();return L.origin+L.pathname+(q?'?'+q:'')};
 var base={page_language:lang};if(internal)base.traffic_type='internal';
 g('js',new Date());g('config',ID,Object.assign({send_page_view:false},base));
-var pv=function(){g('event','page_view',Object.assign({page_location:pageLoc(),page_title:d.title},base))};pv();
-var last=route();w.addEventListener('hashchange',function(){var r=route();if(r!==last){last=r;setTimeout(pv,60)}});
+var pv=function(){g('event','page_view',Object.assign({page_location:pageLoc(),page_title:d.title},base))};if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',function(){setTimeout(pv,0)});else pv();
+var last=route();w.addEventListener('hashchange',function(){var r=route();if(r!==last){last=r;setTimeout(pv,300)}});
 var ev=function(name,p){g('event',name,Object.assign({car_id:carFromPath()},p||{}))};w.efTrack=ev;
 var where=function(a){var s=a.closest('[data-ga],footer,header,nav,form,section,main,aside');if(!s)return'page';return s.getAttribute('data-ga')||s.id||s.className.split(' ')[0]||s.tagName.toLowerCase()};
 d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
