@@ -1903,10 +1903,11 @@ const LITE_SET = new Set(["cullinan-hd-1", "cullinan-hd-2", "cullinan-hd-3", "fo
 const lite = (() => { const c = navigator.connection; return matchMedia('(max-width:900px), (max-aspect-ratio:4/5)').matches || !!(c && (c.saveData || /2g|3g/.test(c.effectiveType || ''))); })();
 const vsrc = p => { const m = (p || '').match(/^videos\/([\w-]+)\.mp4$/); return (lite && m && LITE_SET.has(m[1])) ? 'videos/m/' + m[1] + '.mp4' : p; };
 const play = v => { if (!v.getAttribute('src')) return; v.muted = true; v.playsInline = true; const p = v.play(); if (p) p.catch(() => {}); };
-const arm = v => { if (v.id === 'film' && !window.__filmGo) return; if (!v.getAttribute('src') && v.dataset.src) { v._clip = 0; v.src = vsrc(v.dataset.src); } if (v.preload !== 'auto') v.preload = 'auto'; };
+const arm = v => { if (!window.__filmGo) return; if (!v.getAttribute('src') && v.dataset.src) { v._clip = 0; v.src = vsrc(v.dataset.src); } if (v.preload !== 'auto') v.preload = 'auto'; };
 const disarm = v => { if (v.getAttribute('src') && v.dataset.src && v.id !== 'film') { v.pause(); v.removeAttribute('src'); v.preload = 'none'; v.load(); } };
 const autoVids = $$('video[data-auto]');
-window.__filmKick = () => { const f = $('#film'); if (f && (f._inView || view === 'home')) { if (f.preload !== 'auto') f.preload = 'auto'; play(f); } };
+window.__filmKick = () => { const f = $('#film'); if (f && (f._inView || view === 'home')) { arm(f); play(f); } (window.__afterGo || []).forEach(fn => fn()); window.__afterGo = []; if (window.__stacks) window.__stacks(); };
+const afterGo = fn => { if (window.__filmGo) fn(); else (window.__afterGo = window.__afterGo || []).push(fn); };
 const vio = new IntersectionObserver(es => es.forEach(e => {
   e.target._inView = e.isIntersecting;
   if (e.isIntersecting) { arm(e.target); play(e.target); } else e.target.pause();
@@ -2197,7 +2198,7 @@ $$('[data-top]').forEach(a => a.addEventListener('click', e => { e.preventDefaul
 const rail = $('#menuRail');
 $$('.card').forEach(c => {
   const a = document.createElement('a'); a.href = '#/collection/' + c.id; a.className = 'menu__car';
-  const img = document.createElement('img'); img.src = $('video', c).getAttribute('poster') || $('video', c).dataset.poster || $('video', c).dataset.eposter || ''; img.alt = ''; img.loading = 'lazy';
+  const img = document.createElement('img'), isrc = $('video', c).getAttribute('poster') || $('video', c).dataset.poster || $('video', c).dataset.eposter || ''; img.alt = ''; img.loading = 'lazy'; afterGo(() => { img.src = isrc; });
   const sp = document.createElement('span'); sp.textContent = $('.card__model', c).textContent;
   a.append(img, sp); a.addEventListener('click', () => setMenu(false)); rail.appendChild(a);
 });
