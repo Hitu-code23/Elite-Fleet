@@ -82,7 +82,7 @@ var internal=false;try{if(/[?&]ef_internal=1\b/.test(L.search))localStorage.setI
 var lang=(d.documentElement.lang||'en').slice(0,2);
 var route=function(){var m=L.hash.match(/^#\/([\w-]+)(?:\/([\w-]+))?/);return m?m[1]+(m[2]?'/'+m[2]:''):''};
 var carFromPath=function(){var m=L.pathname.match(/\/cars\/([\w-]+)\.html$/);if(m)return m[1];m=L.hash.match(/^#\/collection\/([\w-]+)/);return m?m[1]:''};
-var pageLoc=function(){var r=route(),u=L.origin+L.pathname;return r?u+'?view='+r:u};
+var pageLoc=function(){var r=route(),q=new URLSearchParams(L.search);q.delete('ef_internal');q.delete('v');if(r)q.set('view',r);q=q.toString();return L.origin+L.pathname+(q?'?'+q:'')};
 var base={page_language:lang};if(internal)base.traffic_type='internal';
 g('js',new Date());g('config',ID,Object.assign({send_page_view:false},base));
 var pv=function(){g('event','page_view',Object.assign({page_location:pageLoc(),page_title:d.title},base))};pv();
