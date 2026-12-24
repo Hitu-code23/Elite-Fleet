@@ -1,0 +1,922 @@
+{
+ "text": {
+  "Home": {
+   "ru": "Главная",
+   "ar": "الرئيسية"
+  },
+  "Rent in Dubai": {
+   "ru": "Аренда в Дубае",
+   "ar": "استأجر في دبي"
+  },
+  "Blog": {
+   "ru": "Блог",
+   "ar": "المدونة"
+  },
+  "Collection": {
+   "ru": "Коллекция",
+   "ar": "المجموعة"
+  },
+  "About": {
+   "ru": "О нас",
+   "ar": "من نحن"
+  },
+  "Contact": {
+   "ru": "Контакты",
+   "ar": "تواصل معنا"
+  },
+  "Reserve a car": {
+   "ru": "Забронировать авто",
+   "ar": "احجز سيارة"
+  },
+  "Skip to content": {
+   "ru": "К содержимому",
+   "ar": "انتقل إلى المحتوى"
+  },
+  "Open menu": {
+   "ru": "Открыть меню",
+   "ar": "فتح القائمة"
+  },
+  "Close menu": {
+   "ru": "Закрыть меню",
+   "ar": "إغلاق القائمة"
+  },
+  "Chat with us": {
+   "ru": "Напишите нам",
+   "ar": "تحدث معنا"
+  },
+  "EliteFleet. Drive beyond ordinary. Luxury car rental in Dubai.": {
+   "ru": "EliteFleet. За гранью обычного. Аренда люксовых автомобилей в Дубае.",
+   "ar": "EliteFleet. قُد ما هو أبعد من المألوف. تأجير السيارات الفاخرة في دبي."
+  },
+  "Drive beyond ordinary.": {
+   "ru": "За гранью обычного.",
+   "ar": "قُد ما هو أبعد من المألوف."
+  },
+  "Luxury Car Rental · Dubai": {
+   "ru": "Аренда люксовых автомобилей · Дубай",
+   "ar": "تأجير السيارات الفاخرة · دبي"
+  },
+  "Explore the collection": {
+   "ru": "Смотреть коллекцию",
+   "ar": "استكشف المجموعة"
+  },
+  "The collection": {
+   "ru": "Коллекция",
+   "ar": "المجموعة"
+  },
+  "How it works": {
+   "ru": "Как это работает",
+   "ar": "كيف يعمل"
+  },
+  "Three steps from browsing to driving.": {
+   "ru": "Три шага — от выбора до поездки.",
+   "ar": "ثلاث خطوات من التصفح إلى القيادة."
+  },
+  "Choose a car": {
+   "ru": "Выберите автомобиль",
+   "ar": "اختر سيارة"
+  },
+  "Browse the collection and save the cars you like to your shortlist.": {
+   "ru": "Посмотрите коллекцию и сохраните понравившиеся автомобили в избранное.",
+   "ar": "تصفّح المجموعة واحفظ السيارات التي تعجبك في قائمتك المفضلة."
+  },
+  "Send your dates": {
+   "ru": "Отправьте даты",
+   "ar": "أرسل مواعيدك"
+  },
+  "One message on WhatsApp with your dates. We confirm availability and the rate.": {
+   "ru": "Одно сообщение в WhatsApp с вашими датами. Мы подтвердим наличие и стоимость.",
+   "ar": "رسالة واحدة عبر واتساب بمواعيدك، ونؤكد لك التوفر والسعر."
+  },
+  "Get the keys": {
+   "ru": "Получите ключи",
+   "ar": "استلم المفاتيح"
+  },
+  "We arrange the handover with you, and the car is yours for the trip.": {
+   "ru": "Мы согласуем с вами передачу автомобиля — и он ваш на всю поездку.",
+   "ar": "ننسّق معك موعد التسليم، والسيارة لك طوال رحلتك."
+  },
+  "Choose your car": {
+   "ru": "Выбрать автомобиль",
+   "ar": "اختر سيارتك"
+  },
+  "Your city. Your pace.": {
+   "ru": "Ваш город. Ваш ритм.",
+   "ar": "مدينتك. إيقاعك."
+  },
+  "Exceptional cars. Effortless journeys.": {
+   "ru": "Исключительные автомобили. Лёгкие поездки.",
+   "ar": "سيارات استثنائية. رحلات بلا عناء."
+  },
+  "Dubai, experienced differently.": {
+   "ru": "Дубай — по-новому.",
+   "ar": "دبي، بتجربة مختلفة."
+  },
+  "Your next drive starts here.": {
+   "ru": "Ваша следующая поездка начинается здесь.",
+   "ar": "رحلتك القادمة تبدأ من هنا."
+  },
+  "Reserve your experience": {
+   "ru": "Забронировать",
+   "ar": "احجز تجربتك"
+  },
+  "Filmed in our Dubai showroom. Availability changes, so send your dates and we'll confirm.": {
+   "ru": "Снято в нашем шоуруме в Дубае. Наличие меняется — отправьте даты, и мы подтвердим.",
+   "ar": "صُوّرت في صالة عرضنا في دبي. يتغير التوفر باستمرار، لذا أرسل مواعيدك وسنؤكد لك."
+  },
+  "All cars": {
+   "ru": "Все",
+   "ar": "جميع السيارات"
+  },
+  "SUVs": {
+   "ru": "Внедорожники",
+   "ar": "سيارات الدفع الرباعي"
+  },
+  "Convertibles": {
+   "ru": "Кабриолеты",
+   "ar": "المكشوفة"
+  },
+  "VIP vans": {
+   "ru": "VIP-минивэны",
+   "ar": "فانات VIP"
+  },
+  "Saved": {
+   "ru": "Избранное",
+   "ar": "المحفوظة"
+  },
+  "Your shortlist is empty. Tap the heart on any car to save it here.": {
+   "ru": "В избранном пока пусто. Нажмите на сердечко у любого автомобиля, чтобы сохранить его здесь.",
+   "ar": "قائمتك فارغة. اضغط على القلب في أي سيارة لحفظها هنا."
+  },
+  "Luxury SUV": {
+   "ru": "Люксовый внедорожник",
+   "ar": "سيارة دفع رباعي فاخرة"
+  },
+  "Super SUV": {
+   "ru": "Суперкроссовер",
+   "ar": "سيارة دفع رباعي خارقة"
+  },
+  "Full-size luxury SUV": {
+   "ru": "Полноразмерный люксовый внедорожник",
+   "ar": "سيارة دفع رباعي فاخرة كبيرة الحجم"
+  },
+  "Off-road SUV": {
+   "ru": "Внедорожник",
+   "ar": "سيارة دفع رباعي للطرق الوعرة"
+  },
+  "Convertible grand tourer": {
+   "ru": "Кабриолет гран-туризмо",
+   "ar": "سيارة غران توريزمو مكشوفة"
+  },
+  "Performance convertible": {
+   "ru": "Спортивный кабриолет",
+   "ar": "سيارة رياضية مكشوفة"
+  },
+  "VIP van": {
+   "ru": "VIP-минивэн",
+   "ar": "فان VIP"
+  },
+  "Sports cars": {
+   "ru": "Спортивные авто",
+   "ar": "سيارات رياضية"
+  },
+  "Performance hatchback": {
+   "ru": "Спортивный хэтчбек",
+   "ar": "هاتشباك رياضية"
+  },
+  "V8, three rows of seats, panoramic sunroof": {
+   "ru": "V8, три ряда сидений, панорамный люк",
+   "ar": "محرك V8، ثلاثة صفوف مقاعد، فتحة سقف بانورامية"
+  },
+  "Permanent four-wheel drive, light leather interior, side-opening tailgate": {
+   "ru": "Постоянный полный привод, светлая кожа, распашная задняя дверь",
+   "ar": "دفع رباعي دائم، مقصورة جلدية فاتحة، باب خلفي جانبي الفتح"
+  },
+  "2.5 L turbo five-cylinder, quattro all-wheel drive, five seats": {
+   "ru": "2,5 л турбо, пять цилиндров, полный привод quattro, пять мест",
+   "ar": "محرك خماسي الأسطوانات توربو سعة 2.5 لتر، دفع رباعي quattro، خمسة مقاعد"
+  },
+  "All-wheel drive, air suspension, tan leather interior": {
+   "ru": "Полный привод, пневмоподвеска, кожа цвета тан",
+   "ar": "دفع رباعي، تعليق هوائي، مقصورة جلدية بلون بني فاتح"
+  },
+  "6.75 L twin-turbo V12, all-wheel drive, coach doors, starlight headliner": {
+   "ru": "6,75 л V12 битурбо, полный привод, распашные двери, звёздное небо в салоне",
+   "ar": "محرك V12 سعة 6.75 لتر بشاحن توربيني مزدوج، دفع رباعي، أبواب خلفية عكسية، سقف بإضاءة النجوم"
+  },
+  "4.0 L twin-turbo V8, all-wheel drive, five seats": {
+   "ru": "4,0 л V8 битурбо, полный привод, пять мест",
+   "ar": "محرك V8 سعة 4.0 لتر بشاحن توربيني مزدوج، دفع رباعي، خمسة مقاعد"
+  },
+  "6.2 L V8, three rows of seats, quilted leather interior": {
+   "ru": "6,2 л V8, три ряда сидений, стёганая кожа",
+   "ar": "محرك V8 سعة 6.2 لتر، ثلاثة صفوف مقاعد، مقصورة جلدية مبطّنة"
+  },
+  "2.0 L turbo, four-wheel drive, green leather interior": {
+   "ru": "2,0 л турбо, полный привод, зелёная кожаная отделка",
+   "ar": "محرك توربو سعة 2.0 لتر، دفع رباعي، مقصورة جلدية خضراء"
+  },
+  "3.9 L twin-turbo V8, soft-top roof, 2+2 seats": {
+   "ru": "3,9 л V8 битурбо, мягкая крыша, 2+2 места",
+   "ar": "محرك V8 سعة 3.9 لتر بشاحن توربيني مزدوج، سقف قماشي، مقاعد 2+2"
+  },
+  "3.0 L twin-turbo inline-six, soft-top roof, four seats": {
+   "ru": "3,0 л рядная «шестёрка» битурбо, мягкая крыша, четыре места",
+   "ar": "محرك سداسي متتالي سعة 3.0 لتر بشاحن توربيني مزدوج، سقف قماشي، أربعة مقاعد"
+  },
+  "Lounge seating, starlight roof, rear-cabin screen": {
+   "ru": "Кресла-лаунж, звёздное небо, экран в салоне",
+   "ar": "مقاعد صالة فاخرة، سقف بإضاءة النجوم، شاشة في المقصورة الخلفية"
+  },
+  "Rent 7+ days and save": {
+   "ru": "От 7 дней — выгоднее",
+   "ar": "استأجر 7 أيام أو أكثر ووفّر"
+  },
+  "Daily": {
+   "ru": "Сутки",
+   "ar": "يومي"
+  },
+  "Weekly": {
+   "ru": "Неделя",
+   "ar": "أسبوعي"
+  },
+  "Monthly": {
+   "ru": "Месяц",
+   "ar": "شهري"
+  },
+  "On request": {
+   "ru": "По запросу",
+   "ar": "عند الطلب"
+  },
+  "About EliteFleet": {
+   "ru": "О компании EliteFleet",
+   "ar": "عن EliteFleet"
+  },
+  "A Dubai car rental with a hand-picked fleet and a showroom of its own.": {
+   "ru": "Прокат автомобилей в Дубае с тщательно подобранным автопарком и собственным шоурумом.",
+   "ar": "شركة تأجير سيارات في دبي بأسطول مختار بعناية وصالة عرض خاصة بها."
+  },
+  "The EliteFleet difference": {
+   "ru": "Почему EliteFleet",
+   "ar": "ما يميز EliteFleet"
+  },
+  "Curated luxury fleet": {
+   "ru": "Отобранный автопарк",
+   "ar": "أسطول فاخر مختار بعناية"
+  },
+  "A focused selection of luxury and performance cars, not an endless list.": {
+   "ru": "Продуманная подборка люксовых и спортивных автомобилей, а не бесконечный список.",
+   "ar": "تشكيلة مختارة من السيارات الفاخرة والرياضية، لا قائمة لا تنتهي."
+  },
+  "Seamless reservations": {
+   "ru": "Простое бронирование",
+   "ar": "حجز سلس"
+  },
+  "Choose a car and your dates, send it in one message, and we reply with availability.": {
+   "ru": "Выберите автомобиль и даты, отправьте одним сообщением — мы ответим о наличии.",
+   "ar": "اختر السيارة والمواعيد، وأرسلها في رسالة واحدة، ونرد عليك بالتوفر."
+  },
+  "Personalised service": {
+   "ru": "Персональный сервис",
+   "ar": "خدمة شخصية"
+  },
+  "You speak with our team directly, from first message to handover.": {
+   "ru": "Вы общаетесь напрямую с нашей командой — от первого сообщения до передачи ключей.",
+   "ar": "تتواصل مع فريقنا مباشرة، من أول رسالة حتى تسليم السيارة."
+  },
+  "Send us the car and your dates. We'll confirm availability and the rate before anything is booked.": {
+   "ru": "Сообщите нам автомобиль и даты. Мы подтвердим наличие и стоимость до бронирования.",
+   "ar": "أخبرنا بالسيارة ومواعيدك. سنؤكد التوفر والسعر قبل أي حجز."
+  },
+  "Prefer to talk first? Reach us directly.": {
+   "ru": "Хотите сначала поговорить? Свяжитесь с нами напрямую.",
+   "ar": "تفضّل التحدث أولاً؟ تواصل معنا مباشرة."
+  },
+  "WhatsApp": {
+   "ru": "WhatsApp",
+   "ar": "واتساب"
+  },
+  "Phone": {
+   "ru": "Телефон",
+   "ar": "الهاتف"
+  },
+  "Email": {
+   "ru": "Эл. почта",
+   "ar": "البريد الإلكتروني"
+  },
+  "Showroom": {
+   "ru": "Шоурум",
+   "ar": "صالة العرض"
+  },
+  "Instagram": {
+   "ru": "Instagram",
+   "ar": "إنستغرام"
+  },
+  "Your dates": {
+   "ru": "Ваши даты",
+   "ar": "مواعيدك"
+  },
+  "Pick-up date": {
+   "ru": "Дата получения",
+   "ar": "تاريخ الاستلام"
+  },
+  "Return date": {
+   "ru": "Дата возврата",
+   "ar": "تاريخ الإرجاع"
+  },
+  "How we reach you": {
+   "ru": "Как с вами связаться",
+   "ar": "كيف نتواصل معك"
+  },
+  "Full name": {
+   "ru": "Имя и фамилия",
+   "ar": "الاسم الكامل"
+  },
+  "Mobile number": {
+   "ru": "Мобильный номер",
+   "ar": "رقم الجوال"
+  },
+  "Anything else (optional)": {
+   "ru": "Комментарий (необязательно)",
+   "ar": "ملاحظات أخرى (اختياري)"
+  },
+  "Pick-up location, questions": {
+   "ru": "Место получения, вопросы",
+   "ar": "مكان الاستلام، أسئلة"
+  },
+  "Send on WhatsApp": {
+   "ru": "Отправить в WhatsApp",
+   "ar": "أرسل عبر واتساب"
+  },
+  "Send by email": {
+   "ru": "Отправить по почте",
+   "ar": "أرسل بالبريد الإلكتروني"
+  },
+  "This sends an enquiry, not a booking. Your reservation is confirmed only when our team replies.": {
+   "ru": "Это запрос, а не бронирование. Бронирование подтверждается только после ответа нашей команды.",
+   "ar": "هذا طلب استفسار وليس حجزاً. يتم تأكيد الحجز فقط عند رد فريقنا."
+  },
+  "Choose a car.": {
+   "ru": "Выберите автомобиль.",
+   "ar": "اختر سيارة."
+  },
+  "Add a pick-up date.": {
+   "ru": "Укажите дату получения.",
+   "ar": "أضف تاريخ الاستلام."
+  },
+  "Return date must be on or after pick-up.": {
+   "ru": "Дата возврата не может быть раньше даты получения.",
+   "ar": "يجب أن يكون تاريخ الإرجاع في يوم الاستلام أو بعده."
+  },
+  "Add a return date.": {
+   "ru": "Укажите дату возврата.",
+   "ar": "أضف تاريخ الإرجاع."
+  },
+  "Add your name.": {
+   "ru": "Укажите ваше имя.",
+   "ar": "أضف اسمك."
+  },
+  "Add a mobile number we can reach you on.": {
+   "ru": "Укажите мобильный номер для связи.",
+   "ar": "أضف رقم جوال يمكننا التواصل معك عليه."
+  },
+  "Your enquiry is ready in WhatsApp. Tap send there and our team will reply with availability.": {
+   "ru": "Ваш запрос готов в WhatsApp. Нажмите «Отправить», и наша команда ответит о наличии.",
+   "ar": "طلبك جاهز في واتساب. اضغط إرسال وسيرد فريقنا بالتوفر."
+  },
+  "Your enquiry is ready in your email app. Send it there and our team will reply with availability.": {
+   "ru": "Ваш запрос готов в почтовом приложении. Отправьте его, и наша команда ответит о наличии.",
+   "ar": "طلبك جاهز في تطبيق البريد. أرسله وسيرد فريقنا بالتوفر."
+  },
+  "Saved to your shortlist": {
+   "ru": "Добавлено в избранное",
+   "ar": "أُضيفت إلى قائمتك"
+  },
+  "Removed from your shortlist": {
+   "ru": "Удалено из избранного",
+   "ar": "أُزيلت من قائمتك"
+  },
+  "EliteFleet Car Rental. Luxury and performance cars in Dubai.": {
+   "ru": "Прокат автомобилей EliteFleet. Люксовые и спортивные автомобили в Дубае.",
+   "ar": "EliteFleet لتأجير السيارات. سيارات فاخرة ورياضية في دبي."
+  },
+  "Explore": {
+   "ru": "Разделы",
+   "ar": "استكشف"
+  },
+  "Follow": {
+   "ru": "Мы в соцсетях",
+   "ar": "تابعنا"
+  },
+  "Back to top": {
+   "ru": "Наверх",
+   "ar": "العودة للأعلى"
+  },
+  "EliteFleet Car Rental, Dubai": {
+   "ru": "EliteFleet Car Rental, Дубай",
+   "ar": "EliteFleet لتأجير السيارات، دبي"
+  },
+  "WhatsApp number": {
+   "ru": "Номер WhatsApp",
+   "ar": "رقم واتساب"
+  },
+  "Phone number": {
+   "ru": "Номер телефона",
+   "ar": "رقم الهاتف"
+  },
+  "Email address": {
+   "ru": "Адрес эл. почты",
+   "ar": "البريد الإلكتروني"
+  },
+  "Showroom address": {
+   "ru": "Адрес шоурума",
+   "ar": "عنوان صالة العرض"
+  },
+  "to be added": {
+   "ru": "скоро появится",
+   "ar": "سيُضاف قريباً"
+  },
+  "Chat on WhatsApp": {
+   "ru": "Написать в WhatsApp",
+   "ar": "تحدث معنا عبر واتساب"
+  },
+  "Hours": {
+   "ru": "Часы работы",
+   "ar": "ساعات العمل"
+  },
+  "Your car": {
+   "ru": "Ваш автомобиль",
+   "ar": "سيارتك"
+  },
+  "View car": {
+   "ru": "Смотреть авто",
+   "ar": "عرض السيارة"
+  },
+  "Payment methods": {
+   "ru": "Способы оплаты",
+   "ar": "طرق الدفع"
+  },
+  "Pay the way that suits you. Your payment is arranged with our team once your car and dates are confirmed.": {
+   "ru": "Платите так, как вам удобно. Оплата согласуется с нашей командой после подтверждения автомобиля и дат.",
+   "ar": "ادفع بالطريقة التي تناسبك. يتم ترتيب الدفع مع فريقنا بعد تأكيد السيارة والمواعيد."
+  },
+  "Credit & debit cards": {
+   "ru": "Кредитные и дебетовые карты",
+   "ar": "البطاقات الائتمانية والمدينة"
+  },
+  "On our card machine (POS) at the showroom, or by secure payment link.": {
+   "ru": "Через терминал (POS) в шоуруме или по защищённой платёжной ссылке.",
+   "ar": "عبر جهاز الدفع (POS) في صالة العرض، أو عبر رابط دفع آمن."
+  },
+  "Mobile wallets": {
+   "ru": "Мобильные кошельки",
+   "ar": "المحافظ الإلكترونية"
+  },
+  "Tap to pay with your phone or watch.": {
+   "ru": "Оплата касанием телефона или часов.",
+   "ar": "ادفع بلمسة من هاتفك أو ساعتك."
+  },
+  "Pay later": {
+   "ru": "Оплата частями",
+   "ar": "ادفع لاحقاً"
+  },
+  "Split your rental into interest-free instalments, subject to approval.": {
+   "ru": "Разделите оплату аренды на беспроцентные платежи (при одобрении).",
+   "ar": "قسّم قيمة الإيجار على دفعات بدون فوائد، بعد الموافقة."
+  },
+  "Crypto": {
+   "ru": "Криптовалюта",
+   "ar": "العملات الرقمية"
+  },
+  "Pay in digital currency through a licensed payment partner.": {
+   "ru": "Оплата цифровой валютой через лицензированного платёжного партнёра.",
+   "ar": "ادفع بالعملات الرقمية عبر شريك دفع مرخّص."
+  },
+  "Cash & transfer": {
+   "ru": "Наличные и перевод",
+   "ar": "نقداً وتحويل بنكي"
+  },
+  "Pay in AED cash at the showroom, or by bank transfer.": {
+   "ru": "Наличными в дирхамах (AED) в шоуруме или банковским переводом.",
+   "ar": "ادفع نقداً بالدرهم في صالة العرض، أو عبر تحويل بنكي."
+  },
+  "Card machine (POS)": {
+   "ru": "Терминал (POS)",
+   "ar": "جهاز الدفع (POS)"
+  },
+  "Cash (AED)": {
+   "ru": "Наличные (AED)",
+   "ar": "نقداً (درهم)"
+  },
+  "Bank transfer": {
+   "ru": "Банковский перевод",
+   "ar": "تحويل بنكي"
+  },
+  "Pay online": {
+   "ru": "Оплатить онлайн",
+   "ar": "ادفع أونلاين"
+  },
+  "Secure payment page. Use it once our team has confirmed your booking and the amount.": {
+   "ru": "Защищённая страница оплаты. Используйте её после того, как наша команда подтвердит бронирование и сумму.",
+   "ar": "صفحة دفع آمنة. استخدمها بعد أن يؤكد فريقنا حجزك والمبلغ."
+  },
+  "Preferred payment (optional)": {
+   "ru": "Предпочтительный способ оплаты (необязательно)",
+   "ar": "طريقة الدفع المفضلة (اختياري)"
+  },
+  "No preference": {
+   "ru": "Без предпочтений",
+   "ar": "لا تفضيل"
+  },
+  "Card": {
+   "ru": "Карта",
+   "ar": "بطاقة"
+  },
+  "Postpay (pay later)": {
+   "ru": "Postpay (оплата частями)",
+   "ar": "Postpay (ادفع لاحقاً)"
+  },
+  "Cash or bank transfer": {
+   "ru": "Наличные или перевод",
+   "ar": "نقداً أو تحويل بنكي"
+  },
+  "We accept": {
+   "ru": "Мы принимаем",
+   "ar": "نقبل"
+  },
+  "Cards": {
+   "ru": "Карты",
+   "ar": "البطاقات"
+  },
+  "Cash": {
+   "ru": "Наличные",
+   "ar": "نقداً"
+  },
+  "Open 7 days a week": {
+   "ru": "Открыто 7 дней в неделю",
+   "ar": "مفتوح 7 أيام في الأسبوع"
+  },
+  "On film": {
+   "ru": "В кадре",
+   "ar": "على الشاشة"
+  },
+  "Dubai, by Rolls-Royce.": {
+   "ru": "Дубай в стиле Rolls-Royce.",
+   "ar": "دبي على طريقة رولز رويس."
+  },
+  "Our black Cullinan by the Burj Al Arab. Rent it by the day, the week or the month.": {
+   "ru": "Наш чёрный Cullinan у Бурдж-эль-Араба. Арендуйте на день, неделю или месяц.",
+   "ar": "سيارة كولينان السوداء لدينا بجانب برج العرب. استأجرها لليوم أو للأسبوع أو للشهر."
+  },
+  "See it in the collection": {
+   "ru": "Смотреть в коллекции",
+   "ar": "شاهدها في المجموعة"
+  },
+  "Track-bred supercar": {
+   "ru": "Суперкар для трека",
+   "ar": "سيارة خارقة بروح الحلبة"
+  },
+  "5.2 L V10, rear-wheel drive, two seats": {
+   "ru": "5,2 л V10, задний привод, два места",
+   "ar": "محرك V10 سعة 5.2 لتر، دفع خلفي، مقعدان"
+  },
+  "Hybrid supercar": {
+   "ru": "Гибридный суперкар",
+   "ar": "سيارة خارقة هجينة"
+  },
+  "3.0 L twin-turbo V6 plug-in hybrid, dihedral doors, two seats": {
+   "ru": "3,0 л V6 битурбо, подключаемый гибрид, двери «крылья бабочки», два места",
+   "ar": "محرك V6 سعة 3.0 لتر بشاحن توربيني مزدوج هجين قابل للشحن، أبواب ترتفع للأعلى، مقعدان"
+  },
+  "Track-focused sports car": {
+   "ru": "Спорткар для трека",
+   "ar": "سيارة رياضية مخصصة للحلبة"
+  },
+  "4.0 L naturally aspirated flat-six, rear-wheel drive, two seats": {
+   "ru": "4,0 л атмосферный оппозитный «шестой», задний привод, два места",
+   "ar": "محرك سداسي متقابل سعة 4.0 لتر بسحب طبيعي، دفع خلفي، مقعدان"
+  },
+  "Convertible supercar": {
+   "ru": "Суперкар-кабриолет",
+   "ar": "سيارة خارقة مكشوفة"
+  },
+  "3.9 L twin-turbo V8, folding hard top, two seats": {
+   "ru": "3,9 л V8 битурбо, складная жёсткая крыша, два места",
+   "ar": "محرك V8 سعة 3.9 لتر بشاحن توربيني مزدوج، سقف صلب قابل للطي، مقعدان"
+  },
+  "5.2 L V10, soft-top roof, two seats": {
+   "ru": "5,2 л V10, мягкая крыша, два места",
+   "ar": "محرك V10 سعة 5.2 لتر، سقف قماشي، مقعدان"
+  },
+  "Luxury convertible": {
+   "ru": "Люксовый кабриолет",
+   "ar": "سيارة فاخرة مكشوفة"
+  },
+  "6.6 L twin-turbo V12, soft-top roof, four seats": {
+   "ru": "6,6 л V12 битурбо, мягкая крыша, четыре места",
+   "ar": "محرك V12 سعة 6.6 لتر بشاحن توربيني مزدوج، سقف قماشي، أربعة مقاعد"
+  },
+  "Flagship luxury sedan": {
+   "ru": "Флагманский люксовый седан",
+   "ar": "سيدان فاخرة رائدة"
+  },
+  "6.75 L twin-turbo V12, coach doors, starlight headliner": {
+   "ru": "6,75 л V12 битурбо, распашные двери, звёздное небо в салоне",
+   "ar": "محرك V12 سعة 6.75 لتر بشاحن توربيني مزدوج، أبواب خلفية عكسية، سقف بإضاءة النجوم"
+  },
+  "Luxury sedan": {
+   "ru": "Люксовый седан",
+   "ar": "سيدان فاخرة"
+  },
+  "6.75 L twin-turbo V12, all-wheel drive, starlight headliner": {
+   "ru": "6,75 л V12 битурбо, полный привод, звёздное небо в салоне",
+   "ar": "محرك V12 سعة 6.75 لتر بشاحن توربيني مزدوج، دفع رباعي، سقف بإضاءة النجوم"
+  },
+  "Performance SUV": {
+   "ru": "Спортивный кроссовер",
+   "ar": "سيارة دفع رباعي رياضية"
+  },
+  "4.0 L twin-turbo V8, quattro all-wheel drive, five seats": {
+   "ru": "4,0 л V8 битурбо, полный привод quattro, пять мест",
+   "ar": "محرك V8 سعة 4.0 لتر بشاحن توربيني مزدوج، دفع رباعي quattro، خمسة مقاعد"
+  },
+  "Full-size SUV": {
+   "ru": "Полноразмерный внедорожник",
+   "ar": "سيارة دفع رباعي كبيرة الحجم"
+  },
+  "Four-wheel drive, three rows of seats, seven seats": {
+   "ru": "Полный привод, три ряда сидений, семь мест",
+   "ar": "دفع رباعي، ثلاثة صفوف مقاعد، سبعة مقاعد"
+  },
+  "Premium SUV": {
+   "ru": "Премиальный кроссовер",
+   "ar": "سيارة دفع رباعي فاخرة متوسطة"
+  },
+  "2.0 L turbo, 4MATIC all-wheel drive, five seats": {
+   "ru": "2,0 л турбо, полный привод 4MATIC, пять мест",
+   "ar": "محرك توربو سعة 2.0 لتر، دفع رباعي 4MATIC، خمسة مقاعد"
+  },
+  "Sedans": {
+   "ru": "Седаны",
+   "ar": "سيدان"
+  },
+  "Availability changes, so send your dates and we'll confirm.": {
+   "ru": "Наличие меняется — отправьте даты, и мы подтвердим.",
+   "ar": "يتغير التوفر باستمرار، لذا أرسل مواعيدك وسنؤكد لك."
+  },
+  "Find the showroom": {
+   "ru": "Как нас найти",
+   "ar": "موقع صالة العرض"
+  },
+  "Get directions": {
+   "ru": "Проложить маршрут",
+   "ar": "احصل على الاتجاهات"
+  },
+  "Al Quoz showroom, open 7 days": {
+   "ru": "Шоурум в Аль-Кузе, открыто 7 дней в неделю",
+   "ar": "صالة العرض في القوز، مفتوحة 7 أيام في الأسبوع"
+  },
+  "Rent by type and brand": {
+   "ru": "Аренда по типу и марке",
+   "ar": "استأجر حسب الفئة والعلامة"
+  },
+  "Supercar & sports car rental": {
+   "ru": "Аренда суперкаров",
+   "ar": "تأجير سيارات خارقة ورياضية"
+  },
+  "Luxury SUV rental": {
+   "ru": "Аренда внедорожников",
+   "ar": "تأجير سيارات دفع رباعي فاخرة"
+  },
+  "Convertible rental": {
+   "ru": "Аренда кабриолетов",
+   "ar": "تأجير سيارات مكشوفة"
+  },
+  "Rolls-Royce rental": {
+   "ru": "Аренда Rolls-Royce",
+   "ar": "تأجير رولز رويس"
+  },
+  "Lamborghini rental": {
+   "ru": "Аренда Lamborghini",
+   "ar": "تأجير لامبورغيني"
+  },
+  "Ferrari rental": {
+   "ru": "Аренда Ferrari",
+   "ar": "تأجير فيراري"
+  },
+  "Monthly car rental": {
+   "ru": "Аренда на месяц",
+   "ar": "تأجير شهري"
+  },
+  "No-deposit rental": {
+   "ru": "Без депозита",
+   "ar": "تأجير بدون تأمين"
+  },
+  "Car with driver": {
+   "ru": "С водителем",
+   "ar": "سيارة مع سائق"
+  },
+  "Hourly rental": {
+   "ru": "Почасовая аренда",
+   "ar": "تأجير بالساعة"
+  },
+  "Airport & hotel delivery": {
+   "ru": "Доставка в аэропорт и отель",
+   "ar": "التوصيل إلى المطار والفندق"
+  }
+ },
+ "attributes": {
+  "Orange leather seats inside the BMW M4 Convertible": {
+   "ru": "Оранжевые кожаные сиденья в BMW M4 Convertible",
+   "ar": "مقاعد جلدية برتقالية داخل BMW M4 Convertible"
+  },
+  "The Cullinan by the Burj Al Arab": {
+   "ru": "Cullinan у отеля Бурдж-эль-Араб",
+   "ar": "كولينان بجانب برج العرب"
+  },
+  "The Cullinan under the palms by the water in Dubai": {
+   "ru": "Cullinan под пальмами у воды в Дубае",
+   "ar": "كولينان تحت النخيل بجانب الماء في دبي"
+  },
+  "The M4 Convertible with its roof opening in the EliteFleet showroom": {
+   "ru": "BMW M4 с открывающейся крышей в шоуруме EliteFleet",
+   "ar": "BMW M4 أثناء فتح السقف في صالة عرض EliteFleet"
+  },
+  "The Roma Spider's cockpit, black leather with yellow stitching": {
+   "ru": "Салон Roma Spider: чёрная кожа с жёлтой строчкой",
+   "ar": "مقصورة روما سبايدر بجلد أسود وخياطة صفراء"
+  },
+  "The matte black Mercedes-AMG G 63 in the EliteFleet showroom": {
+   "ru": "Матовый чёрный Mercedes-AMG G 63 в шоуруме EliteFleet",
+   "ar": "مرسيدس جي 63 AMG باللون الأسود المطفي في صالة عرض EliteFleet"
+  },
+  "Turquoise leather inside the Rolls-Royce Cullinan": {
+   "ru": "Бирюзовая кожа в салоне Rolls-Royce Cullinan",
+   "ar": "جلد فيروزي داخل رولز رويس كولينان"
+  },
+  "Black Audi R8 Spyder on a desert road": {
+   "ru": "Чёрный Audi R8 Spyder на дороге в пустыне",
+   "ar": "أودي R8 سبايدر سوداء على طريق صحراوي"
+  },
+  "Black Audi RS Q8 in a dim garage": {
+   "ru": "Чёрный Audi RS Q8 в полутёмном гараже",
+   "ar": "أودي RS Q8 سوداء في مرآب خافت الإضاءة"
+  },
+  "Black Bentley Bentayga": {
+   "ru": "Чёрный Bentley Bentayga",
+   "ar": "بنتلي بنتايغا سوداء"
+  },
+  "Black Cadillac Escalade": {
+   "ru": "Чёрный Cadillac Escalade",
+   "ar": "كاديلاك إسكاليد سوداء"
+  },
+  "Black GMC Yukon in the EliteFleet showroom": {
+   "ru": "Чёрный GMC Yukon в шоуруме EliteFleet",
+   "ar": "جي إم سي يوكون سوداء في صالة عرض EliteFleet"
+  },
+  "Black Jetour T2 with a green leather interior in the EliteFleet showroom": {
+   "ru": "Чёрный Jetour T2 с зелёным кожаным салоном в шоуруме EliteFleet",
+   "ar": "جيتور T2 سوداء بمقصورة جلدية خضراء في صالة عرض EliteFleet"
+  },
+  "Black Land Rover Defender in the EliteFleet showroom": {
+   "ru": "Чёрный Land Rover Defender в шоуруме EliteFleet",
+   "ar": "لاند روفر ديفندر سوداء في صالة عرض EliteFleet"
+  },
+  "Black Mercedes-Benz V-Class VIP van with lounge seats in the EliteFleet showroom": {
+   "ru": "Чёрный Mercedes-Benz V-Class VIP с креслами-лаунж в шоуруме EliteFleet",
+   "ar": "مرسيدس V-Class VIP سوداء بمقاعد صالة في صالة عرض EliteFleet"
+  },
+  "Black Rolls-Royce Cullinan with a turquoise interior around Dubai": {
+   "ru": "Чёрный Rolls-Royce Cullinan с бирюзовым салоном на улицах Дубая",
+   "ar": "رولز رويس كولينان سوداء بمقصورة فيروزية في أنحاء دبي"
+  },
+  "Black Rolls-Royce Dawn with a red interior on a desert road in Dubai": {
+   "ru": "Чёрный Rolls-Royce Dawn с красным салоном на дороге в пустыне в Дубае",
+   "ar": "رولز رويس داون سوداء بمقصورة حمراء على طريق صحراوي في دبي"
+  },
+  "Black Rolls-Royce Phantom on a quiet street": {
+   "ru": "Чёрный Rolls-Royce Phantom на тихой улице",
+   "ar": "رولز رويس فانتوم سوداء في شارع هادئ"
+  },
+  "Green BMW M4 Convertible with an orange interior in the EliteFleet showroom": {
+   "ru": "Зелёный BMW M4 Convertible с оранжевым салоном в шоуруме EliteFleet",
+   "ar": "BMW M4 كشف خضراء بمقصورة برتقالية في صالة عرض EliteFleet"
+  },
+  "Grey Audi RS 3 Sportback in the EliteFleet showroom": {
+   "ru": "Серый Audi RS 3 Sportback в шоуруме EliteFleet",
+   "ar": "أودي RS 3 رمادية في صالة عرض EliteFleet"
+  },
+  "Lamborghini Huracán STO in a dark garage": {
+   "ru": "Lamborghini Huracán STO в тёмном гараже",
+   "ar": "لامبورغيني هوراكان STO في مرآب مظلم"
+  },
+  "Matte black Mercedes-AMG G 63 in the EliteFleet showroom": {
+   "ru": "Матовый чёрный Mercedes-AMG G 63 в шоуруме EliteFleet",
+   "ar": "مرسيدس جي 63 AMG باللون الأسود المطفي في صالة عرض EliteFleet"
+  },
+  "Matte black Range Rover with a tan leather interior in the EliteFleet showroom": {
+   "ru": "Матовый чёрный Range Rover со светло-коричневым кожаным салоном в шоуруме EliteFleet",
+   "ar": "رينج روفر سوداء مطفية بمقصورة جلدية بنية فاتحة في صالة عرض EliteFleet"
+  },
+  "Orange McLaren Artura parked at dusk": {
+   "ru": "Оранжевый McLaren Artura в сумерках",
+   "ar": "ماكلارين أرتورا برتقالية عند الغروب"
+  },
+  "Purple Lamborghini Urus on the road in Dubai": {
+   "ru": "Фиолетовый Lamborghini Urus на дороге в Дубае",
+   "ar": "لامبورغيني أوروس بنفسجية على الطريق في دبي"
+  },
+  "Red Ferrari Roma Spider by the Dubai seafront": {
+   "ru": "Красный Ferrari Roma Spider на набережной Дубая",
+   "ar": "فيراري روما سبايدر حمراء على الواجهة البحرية في دبي"
+  },
+  "Rolls-Royce Ghost in a garden": {
+   "ru": "Rolls-Royce Ghost в саду",
+   "ar": "رولز رويس غوست في حديقة"
+  },
+  "The EliteFleet showroom and the fleet on the roads of Dubai": {
+   "ru": "Шоурум EliteFleet и автомобили на дорогах Дубая",
+   "ar": "صالة عرض EliteFleet والسيارات على طرق دبي"
+  },
+  "The purple Lamborghini Urus in the EliteFleet showroom": {
+   "ru": "Фиолетовый Lamborghini Urus в шоуруме EliteFleet",
+   "ar": "لامبورغيني أوروس البنفسجية في صالة عرض EliteFleet"
+  },
+  "The black Rolls-Royce Cullinan by the Burj Al Arab in Dubai": {
+   "ru": "Чёрный Rolls-Royce Cullinan у отеля Бурдж-эль-Араб в Дубае",
+   "ar": "رولز رويس كولينان السوداء بجانب برج العرب في دبي"
+  },
+  "White Mercedes-Benz GLC by a forest": {
+   "ru": "Белый Mercedes-Benz GLC у леса",
+   "ar": "مرسيدس GLC بيضاء بجانب غابة"
+  },
+  "White Nissan Patrol on desert sand": {
+   "ru": "Белый Nissan Patrol на песке в пустыне",
+   "ar": "نيسان باترول بيضاء على رمال الصحراء"
+  },
+  "White Porsche 911 GT3 RS with red wheels": {
+   "ru": "Белый Porsche 911 GT3 RS с красными дисками",
+   "ar": "بورش 911 GT3 RS بيضاء بعجلات حمراء"
+  },
+  "Yellow Ferrari F8 Spider parked outside a hotel": {
+   "ru": "Жёлтый Ferrari F8 Spider у отеля",
+   "ar": "فيراري F8 سبايدر صفراء أمام فندق"
+  },
+  "Cars": {
+   "ru": "Автомобили",
+   "ar": "السيارات"
+  },
+  "Cars to rent in Dubai": {
+   "ru": "Автомобили в аренду в Дубае",
+   "ar": "سيارات للإيجار في دبي"
+  },
+  "Chat with EliteFleet on WhatsApp": {
+   "ru": "Написать EliteFleet в WhatsApp",
+   "ar": "تواصل مع EliteFleet عبر واتساب"
+  },
+  "EliteFleet home": {
+   "ru": "EliteFleet, на главную",
+   "ar": "EliteFleet، الصفحة الرئيسية"
+  },
+  "EliteFleet on Instagram": {
+   "ru": "EliteFleet в Instagram",
+   "ar": "EliteFleet على إنستغرام"
+  },
+  "EliteFleet on film": {
+   "ru": "EliteFleet на видео",
+   "ar": "EliteFleet بالفيديو"
+  },
+  "Enquiry": {
+   "ru": "Заявка",
+   "ar": "طلب استفسار"
+  },
+  "Filter by category": {
+   "ru": "Фильтр по категории",
+   "ar": "تصفية حسب الفئة"
+  },
+  "Language": {
+   "ru": "Язык",
+   "ar": "اللغة"
+  },
+  "Main": {
+   "ru": "Основное меню",
+   "ar": "القائمة الرئيسية"
+  },
+  "Menu": {
+   "ru": "Меню",
+   "ar": "القائمة"
+  },
+  "The experience": {
+   "ru": "Впечатления",
+   "ar": "التجربة"
+  },
+  "Website by Velorien (opens in a new tab)": {
+   "ru": "Сайт от Velorien (откроется в новой вкладке)",
+   "ar": "تصميم الموقع: Velorien (يفتح في نافذة جديدة)"
+  },
+  "EliteFleet luxury car rental in Dubai": {
+   "ru": "EliteFleet: аренда авто люкс в Дубае",
+   "ar": "EliteFleet لتأجير السيارات الفاخرة في دبي"
+  }
+ }
+}
